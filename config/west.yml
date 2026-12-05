@@ -52,6 +52,7 @@
     - name: zmk-feature-input-stream
     - name: zmk-feature-module-physical-layout
     - name: zmk-feature-default-layer
+      revision: codex/custom-rpc-rewrite
     - name: zmk-feature-os-detection
     - name: zmk-feature-runtime-macro
       import: true

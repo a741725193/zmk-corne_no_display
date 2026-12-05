@@ -10,8 +10,6 @@ on:
 jobs:
   build:
     uses: cormoran/zmk/.github/workflows/build-user-config.yml@main+dya
-    with:
-      archive_name: firmware
   draw:
     uses: caksoylar/keymap-drawer/.github/workflows/draw-zmk.yml@main
     permissions:
