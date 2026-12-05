@@ -1,13 +1,15 @@
-name: Build ZMK firmware
+﻿name: Build ZMK firmware
 on:
   workflow_dispatch:
   push:
     paths:
       - "config/**"
+      - "build.yaml"
+      - ".github/workflows/build.yml"
 
 jobs:
   build:
-    uses: zmkfirmware/zmk/.github/workflows/build-user-config.yml@v0.3.0
+    uses: cormoran/zmk/.github/workflows/build-user-config.yml@main+dya
   draw:
     uses: caksoylar/keymap-drawer/.github/workflows/draw-zmk.yml@main
     permissions:
@@ -23,4 +25,3 @@ jobs:
       destination: "both"
       parse_args: ""  # map of extra args to pass to `keymap parse`, e.g. "corne:'-l Def Lwr Rse' cradio:''"
       draw_args: ""   # map of extra args to pass to `keymap draw`, e.g. "corne:'-k corne_rotated' cradio:'-k paroxysm'"
-
