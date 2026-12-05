@@ -1,4 +1,4 @@
-layout: {zmk_keyboard: corne, layout_name: default_transform}
+layout: {zmk_keyboard: corne, layout_name: foostan_corne_6col_layout}
 layers:
   QWERTY:
   - $$mdi:keyboard-tab$$
