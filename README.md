@@ -1,4 +1,4 @@
-﻿# Origin Corne (ZMK)
+# Origin Corne (ZMK)
 
 ZMK config for a Corne (no display), updated to a DYA Studio-compatible ZMK setup.
 
